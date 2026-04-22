@@ -1,0 +1,6 @@
+{
+  "name": "Employee Horizon: Java Microservices",
+  "description": "A comprehensive Employee Management System built with Java 21, Spring Boot, and Spring Cloud microservices architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Java", "Spring Boot", "Microservices"]
+}
