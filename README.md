@@ -221,4 +221,4 @@ The frontend follows the **Bold Typography** aesthetic:
 **Aashish Makwana**
 
 ---
-*Created for portfolio display. Optimized for engineering excellence.*
+
